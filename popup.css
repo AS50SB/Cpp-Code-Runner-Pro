@@ -1,0 +1,68 @@
+/* 保持原有样式，添加以下内容 */
+
+/* CodeMirror 编辑器样式 */
+.CodeMirror {
+    height: 250px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.CodeMirror-focused {
+    border-color: #667eea;
+}
+
+.CodeMirror-gutters {
+    background-color: #282a36;
+    border-right: 1px solid #44475a;
+}
+
+.CodeMirror-linenumber {
+    color: #6272a4;
+}
+
+.CodeMirror-activeline-background {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 语法高亮颜色 */
+.cm-keyword { color: #ff79c6; font-weight: bold; }
+.cm-builtin { color: #50fa7b; }
+.cm-string { color: #f1fa8c; }
+.cm-comment { color: #6272a4; font-style: italic; }
+.cm-number { color: #bd93f9; }
+.cm-def { color: #50fa7b; }
+.cm-variable { color: #f8f8f2; }
+.cm-variable-2 { color: #8be9fd; }
+.cm-operator { color: #ff79c6; }
+.cm-bracket { color: #f8f8f2; }
+.cm-tag { color: #ff79c6; }
+.cm-attribute { color: #50fa7b; }
+.cm-property { color: #66d9ef; }
+
+/* 补全提示框 */
+.CodeMirror-hints {
+    background: #282a36;
+    border: 1px solid #44475a;
+    border-radius: 4px;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 13px;
+    z-index: 10000;
+}
+
+.CodeMirror-hint {
+    color: #f8f8f2;
+    padding: 4px 8px;
+}
+
+.CodeMirror-hint-active {
+    background-color: #44475a;
+    color: #50fa7b;
+}
+
+/* 移除旧的 textarea 样式 */
+#code-input {
+    display: none;
+}
